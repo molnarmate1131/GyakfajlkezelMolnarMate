@@ -1,0 +1,8 @@
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\bin\Debug\Gyakfajlkezel_MolnarMate1.exe.config
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\bin\Debug\Gyakfajlkezel_MolnarMate1.exe
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\bin\Debug\Gyakfajlkezel_MolnarMate1.pdb
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\obj\Debug\Gyakfajlkezel_MolnarMate1.csproj.AssemblyReference.cache
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\obj\Debug\Gyakfajlkezel_MolnarMate1.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\obj\Debug\Gyakfajlkezel_MolnarMate1.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\obj\Debug\Gyakfajlkezel_MolnarMate1.exe
+C:\Users\tanulo\Desktop\Aranyosi Bence Dominik\1.feladat\Gyakfajlkezel_MolnarMate1\obj\Debug\Gyakfajlkezel_MolnarMate1.pdb
